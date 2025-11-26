@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JAI SHREE RADHEY TEXO FAB — Mink, Fleece Blankets & Bedsheets</title>
+
+    <!-- Tailwind CDN (Play) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      /* small custom tweaks */
+      :root {
+        --accent: #7c3aed; /* purple accent */
+        --muted: #9ca3af;
+        --card-bg: #0b1220;
+        --panel-bg: #0f1724;
+      }
+      .glass {
+        background-color: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(6px);
+      }
+    </style>
+  </head>
+  <body class="bg-[#060613] text-slate-200 antialiased">
+    <!-- Top navigation -->
+    <header
+      class="sticky top-0 z-40 bg-transparent glass border-b border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <div class="flex items-center gap-4">
+            <!-- logo text art -->
+            <div class="flex items-center gap-3">
+              <div
+                class="w-10 h-10 flex items-center justify-center rounded-xl"
+                style="
+                  background: rgba(124, 58, 237, 0.12);
+                  border: 1px solid rgba(124, 58, 237, 0.18);
+                "
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class=""
+                >
+                  <path
+                    d="M4 12h16"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 7h12"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 17h12"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="text-sm font-semibold">
+                  JAI SHREE RADHEY TEXO FAB
+                </div>
+                <div class="text-xs text-[var(--muted)]">
+                  Mink · Fleece Blankets · Bedsheets
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hidden md:flex items-center gap-6">
+            <a href="#products" class="text-sm hover:text-white">Products</a>
+            <a href="#about" class="text-sm hover:text-white">About</a>
+            <a href="#contact" class="text-sm hover:text-white">Contact</a>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <a
+              href="tel:+919996699000"
+              class="hidden sm:inline-block text-sm px-3 py-2 rounded-md border border-slate-800 hover:bg-white/3"
+              >+91 9996699000</a
+            >
+            <button id="mobileMenuBtn" class="md:hidden p-2 rounded bg-white/2">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 7h16M4 12h16M4 17h16"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- mobile menu -->
+      <nav
+        id="mobileMenu"
+        class="md:hidden hidden border-t border-slate-800 bg-[#060613]"
+      >
+        <div class="px-4 py-3 flex flex-col gap-2">
+          <a href="#products" class="py-2">Products</a>
+          <a href="#about" class="py-2">About</a>
+          <a href="#contact" class="py-2">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero (CENTERED) -->
+    <main>
+      <section
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 flex items-center justify-center"
+      >
+        <!-- Constrain inner width so hero content sits centered and looks tidy -->
+        <div class="w-full lg:w-3/4 text-center">
+          <p
+            class="inline-flex items-center justify-center gap-2 text-xs uppercase text-[var(--muted)] font-medium mb-4"
+          >
+            <span class="px-2 py-1 rounded bg-white/3 text-white/90"
+              >Manufacturer</span
+            >
+            &nbsp; • &nbsp;GSTIN: 06AAOFJ8514C1ZE
+          </p>
+
+          <h1
+            class="text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight"
+          >
+            Soft, Warm & Durable Blankets<br class="hidden sm:block" />
+            — Made in Panipat, India
+          </h1>
+
+          <p class="mt-5 text-slate-300 max-w-2xl mx-auto">
+            JAI SHREE RADHEY TEXO FAB manufactures premium mink and fleece
+            blankets and comfortable bedsheets — bulk & retail. Quality pile,
+            vibrant colorfast printing, and dependable delivery from our Panipat
+            units.
+          </p>
+
+          <div class="mt-6 flex flex-wrap gap-3 justify-center">
+            <a
+              class="inline-flex items-center gap-2 px-5 py-3 rounded-lg font-semibold"
+              href="#contact"
+              style="background: var(--accent); color: white"
+            >
+              Get a Quote
+            </a>
+            <a
+              class="inline-flex items-center gap-2 px-4 py-3 rounded-lg border border-slate-700 text-sm"
+              href="#products"
+            >
+              View Products
+            </a>
+          </div>
+
+          <div
+            class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-md mx-auto"
+          >
+            <div
+              class="p-3 rounded-lg glass border border-slate-800 text-left sm:text-center"
+            >
+              <div class="text-xs text-[var(--muted)]">Phone</div>
+              <div class="font-medium">
+                <a href="tel:+919996699000" class="hover:underline"
+                  >+91 9996699000</a
+                >
+              </div>
+            </div>
+            <div
+              class="p-3 rounded-lg glass border border-slate-800 text-left sm:text-center"
+            >
+              <div class="text-xs text-[var(--muted)]">Email</div>
+              <div class="font-medium">
+                <a href="mailto:ocozyblankets@gmail.com" class="hover:underline"
+                  >ocozyblankets@gmail.com</a
+                ><br />
+                <a
+                  href="mailto:jsrtexofab@gmail.com"
+                  class="hover:underline text-sm text-[var(--muted)]"
+                  >jsrtexofab@gmail.com</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 text-sm text-[var(--muted)]">
+            Unit 1: Kabri Road, Near Balaji Mandir, Panipat - 132103 (Haryana)
+            India<br />
+            Unit 2: Vill. Assan Kalan, Assan Khurd, Panipat - 132103 (Haryana)
+            India
+          </div>
+        </div>
+      </section>
+
+      <!-- Features / Why choose us -->
+      <section id="about" class="mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="p-6 rounded-xl border border-slate-800 glass">
+              <h3 class="font-semibold text-lg">Premium Materials</h3>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                High-density mink/fleece for superior warmth and long life.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-xl border border-slate-800 glass">
+              <h3 class="font-semibold text-lg">Bulk Production</h3>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                Capable units in Panipat handling large orders on time.
+              </p>
+            </div>
+
+            <div class="p-6 rounded-xl border border-slate-800 glass">
+              <h3 class="font-semibold text-lg">Custom Prints & Sizes</h3>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                Custom designs, colorfast printing and multiple sizes available.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Products -->
+      <section id="products" class="mt-4">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="text-2xl font-bold">Our Products</h2>
+            <div class="text-sm text-[var(--muted)]">
+              Made in India · Wholesale & Retail
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- card -->
+            <div class="p-6 rounded-2xl border border-slate-800 bg-[#071022]">
+              <img
+                src="./images/mink.avif"
+                class="img-fluid mb-2 rounded"
+                alt="Mink Blankets"
+              />
+              <h4 class="font-semibold">Mink Blankets</h4>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                Soft, dense pile for superior warmth; available in many patterns
+                and sizes.
+              </p>
+              <div class="mt-4">
+                <button
+                  class="px-3 py-2 rounded-md border border-slate-700 text-sm"
+                >
+                  Enquire
+                </button>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-slate-800 bg-[#071022]">
+              <img
+                src="./images/fleece.jpg"
+                class="img-fluid mb-2 rounded"
+                alt="Mink Blankets"
+              />
+              <h4 class="font-semibold">Fleece Blankets</h4>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                Lightweight yet warm — perfect for daily use and gifting.
+              </p>
+              <div class="mt-4">
+                <button
+                  class="px-3 py-2 rounded-md border border-slate-700 text-sm"
+                >
+                  Enquire
+                </button>
+              </div>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-slate-800 bg-[#071022]">
+              <img
+                src="./images/bedsheets.jpg"
+                class="img-fluid mb-2 rounded"
+                alt="Mink Blankets"
+              />
+              <h4 class="font-semibold">Bedsheets</h4>
+              <p class="mt-2 text-sm text-[var(--muted)]">
+                Soft bedsheets with consistent weaving and color retention.
+              </p>
+              <div class="mt-4">
+                <button
+                  class="px-3 py-2 rounded-md border border-slate-700 text-sm"
+                >
+                  Enquire
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials / Stats -->
+      <section class="mt-6">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          <div
+            class="bg-[#071024] p-6 rounded-2xl border border-slate-800 grid grid-cols-1 md:grid-cols-3 gap-6 items-center justify-content-center text-center"
+          >
+            <div>
+              <div class="text-[var(--muted)] text-sm">Years of experience</div>
+              <div class="text-3xl font-extrabold">15+</div>
+            </div>
+            <div>
+              <div class="text-[var(--muted)] text-sm">Orders fulfilled</div>
+              <div class="text-3xl font-extrabold">10k+</div>
+            </div>
+            <div>
+              <div class="text-[var(--muted)] text-sm">Quality checks</div>
+              <div class="text-3xl font-extrabold">Strict</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact form -->
+      <section id="contact" class="mt-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="rounded-2xl p-8 border border-slate-800 bg-[#071021]">
+              <h3 class="text-2xl font-bold">Get a Quote / Enquiry</h3>
+              <p class="mt-2 text-[var(--muted)]">
+                Tell us your requirement — size, quantity, design. We'll respond
+                quickly.
+              </p>
+
+              <form id="contactForm" class="mt-6 space-y-4">
+                <div>
+                  <label class="text-sm text-[var(--muted)] block mb-1"
+                    >Name</label
+                  >
+                  <input
+                    name="name"
+                    required
+                    class="w-full px-4 py-2 rounded-lg bg-transparent border border-slate-700 outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label class="text-sm text-[var(--muted)] block mb-1"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    name="email"
+                    required
+                    class="w-full px-4 py-2 rounded-lg bg-transparent border border-slate-700 outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label class="text-sm text-[var(--muted)] block mb-1"
+                    >Phone</label
+                  >
+                  <input
+                    name="phone"
+                    required
+                    class="w-full px-4 py-2 rounded-lg bg-transparent border border-slate-700 outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label class="text-sm text-[var(--muted)] block mb-1"
+                    >Message / Requirements</label
+                  >
+                  <textarea
+                    name="message"
+                    rows="4"
+                    class="w-full px-4 py-2 rounded-lg bg-transparent border border-slate-700 outline-none"
+                  ></textarea>
+                </div>
+
+                <div class="flex items-center gap-3">
+                  <button
+                    type="submit"
+                    class="px-5 py-2 rounded-lg"
+                    style="background: var(--accent); color: white"
+                  >
+                    Send Enquiry
+                  </button>
+                  <button
+                    type="button"
+                    id="phoneCall"
+                    class="px-4 py-2 rounded-lg border border-slate-700"
+                  >
+                    Call: +91 9996699000
+                  </button>
+                </div>
+
+                <div id="contactMsg" class="text-sm text-[var(--muted)]"></div>
+              </form>
+            </div>
+
+            <div class="rounded-2xl p-6 border border-slate-800 bg-[#071021]">
+              <h4 class="font-semibold">Contact & Factory Info</h4>
+              <div class="mt-4 text-sm text-[var(--muted)] space-y-3">
+                <div>
+                  <div class="text-xs text-[var(--muted)]">GSTIN</div>
+                  <div class="font-medium">06AAOFJ8514C1ZE</div>
+                </div>
+
+                <div>
+                  <div class="text-xs text-[var(--muted)]">Emails</div>
+                  <div class="font-medium">
+                    <a
+                      href="mailto:ocozyblankets@gmail.com"
+                      class="hover:underline"
+                      >ocozyblankets@gmail.com</a
+                    ><br />
+                    <a
+                      href="mailto:jsrtexofab@gmail.com"
+                      class="hover:underline"
+                      >jsrtexofab@gmail.com</a
+                    >
+                  </div>
+                </div>
+
+                <div>
+                  <div class="text-xs text-[var(--muted)]">Units</div>
+                  <div class="font-medium">
+                    Unit 1: Kabri Road, Near Balaji Mandir, Panipat - 132103
+                    (Haryana) India<br />
+                    Unit 2: Vill. Assan Kalan, Assan Khurd, Panipat - 132103
+                    (Haryana) India
+                  </div>
+                </div>
+
+                <div class="pt-3">
+                  <a
+                    href="mailto:ocozyblankets@gmail.com"
+                    class="inline-block px-4 py-2 rounded-md border border-slate-700"
+                    >Email Us</a
+                  >
+                  <a
+                    href="tel:+919996699000"
+                    class="inline-block px-4 py-2 rounded-md border border-slate-700 ml-2"
+                    >Call Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="border-t border-slate-800 mt-12">
+        <div
+          class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4"
+        >
+          <div class="text-sm text-[var(--muted)]">
+            © <span id="year"></span> JAI SHREE RADHEY TEXO FAB — All rights
+            reserved.
+          </div>
+          <div class="flex items-center gap-4 text-sm text-[var(--muted)]">
+            <div>GSTIN: 06AAOFJ8514C1ZE</div>
+            <div>|</div>
+            <a href="mailto:ocozyblankets@gmail.com" class="hover:underline"
+              >ocozyblankets@gmail.com</a
+            >
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Scripts -->
+    <script>
+      // small interactive behaviors
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // mobile menu toggle
+      const mmBtn = document.getElementById("mobileMenuBtn");
+      const mm = document.getElementById("mobileMenu");
+      mmBtn?.addEventListener("click", () => {
+        mm.classList.toggle("hidden");
+      });
+
+      // contact form (demo: prevents real submit)
+      const contactForm = document.getElementById("contactForm");
+      const contactMsg = document.getElementById("contactMsg");
+      contactForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        contactMsg.textContent =
+          "Thanks — your enquiry was recorded. We will call / email you soon.";
+        contactMsg.classList.remove("text-[var(--muted)]");
+        contactMsg.classList.add("text-green-400");
+        contactForm.reset();
+      });
+
+      // phone button quick action
+      document.getElementById("phoneCall")?.addEventListener("click", () => {
+        window.location.href = "tel:+919996699000";
+      });
+    </script>
+  </body>
+</html>
